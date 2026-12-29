@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>跟著投信跑</title>
+  <meta name="robots" content="index,follow">
+  <meta name="description" content="每日波段觀察看板（分享版，不含持倉）">
+  <style>
+    :root { --bg:#f3f1ec; --ink:#1c1a16; --muted:#5d584f; --line:#d9d3c7; --card:#fffcf7; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; padding:20px;
+      font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif TC",serif;
+      background:
+        radial-gradient(1200px 500px at 10% -10%, #e7efe8 0%, transparent 60%),
+        radial-gradient(900px 400px at 100% 0%, #efe6d8 0%, transparent 55%),
+        var(--bg);
+      color:var(--ink);
+    }
+    .wrap { max-width:860px; margin:0 auto; }
+    h1 { font-size:1.55rem; margin:0 0 6px; }
+    .meta { color:var(--muted); margin-bottom:14px; }
+    .card {
+      background:var(--card); border:1px solid var(--line); border-radius:12px;
+      padding:14px 16px; margin:0 0 12px;
+    }
+    a { color:#1e4d7b; }
+    ul { line-height:1.75; padding-left:1.2em; }
+    .btn {
+      display:inline-block; padding:8px 14px; border-radius:8px;
+      background:#1c1a16; color:#fff; text-decoration:none; margin-right:8px;
+    }
+    .btn.outline { background:#fff; color:#1c1a16; border:1px solid var(--line); }
+    
+.site-nav {
+  display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center;
+  margin: 0 0 14px; padding: 10px 12px;
+  background: #fffcf7; border: 1px solid #d9d3c7; border-radius: 10px;
+  font-size: 0.92rem;
+}
+.site-nav a { color: #1e4d7b; text-decoration: none; }
+.site-nav a:hover { text-decoration: underline; }
+.site-nav .muted { color: #5d584f; }
+.site-foot {
+  margin: 28px 0 8px; color: #5d584f; font-size: 0.86rem; line-height: 1.55;
+}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    
+    <h1>跟著投信跑</h1>
+    <p class="meta">每日波段觀察看板（分享版，不含持倉）</p>
+    <div class="card">
+      <p>最新一筆：<a href="daily/20261229.html">115年12月29日</a></p>
+      <p>
+        <a class="btn" href="daily.html">每日彙整</a>
+        <a class="btn outline" href="daily/20261229.html">今日／最新看板</a>
+      </p>
+    </div>
+    <div class="card">
+      <h2>怎麼看</h2>
+      <p>每個交易日收盤後更新一頁 HTML 看板，取代原本的 PDF。分享版已隱藏持倉與部位資訊。</p>
+    </div>
+    
+    <p class="site-foot">本頁為策略觀察紀錄，僅供參考，不構成投資建議。股市有風險，進出場請自行判斷。</p>
+  </div>
+</body>
+</html>
